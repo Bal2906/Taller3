@@ -1,0 +1,32 @@
+# IntelliJ IDEA / Windsurf / Editors
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Gradle
+.gradle/
+build/
+bin/
+.gradletasknamecache
+
+# Build artifacts para Java
+*.class
+
+# Modelos y archivos pesados de Machine Learning (ONNX, JSON de pesos, etc.)
+/Models/
+/models/
+*.onnx
+*.safetensors
+*.bin
+
+# Logs y bases de datos locales
+*.log
+*.sqlite
+*.db
+.codegraph/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

@@ -4,7 +4,7 @@ import dev.langchain4j.model.openai.OpenAiChatModel;
 
 public class ChatModelMain {
     final static String BASE_URL = "https://api.groq.com/openai/v1";
-    final static String API_KEY = "your-api-key";
+    final static String API_KEY = System.getenv("GROQ_API_KEY") != null ? System.getenv("GROQ_API_KEY") : "your-api-key";
     final static String MODEL = "openai/gpt-oss-120b";
 
     public static void main(String[] args) {
