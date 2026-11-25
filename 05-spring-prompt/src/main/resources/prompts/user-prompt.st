@@ -1,0 +1,1 @@
+La pregunta del estudiante es: {pregunta}
