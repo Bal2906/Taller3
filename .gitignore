@@ -1,5 +1,6 @@
-# IntelliJ IDEA / Windsurf / Editors
+# IntelliJ IDEA / VS Code / Windsurf / Editors
 .idea/
+.vscode/
 *.iml
 *.iws
 *.ipr
@@ -14,19 +15,36 @@ bin/
 # Build artifacts para Java
 *.class
 
-# Modelos y archivos pesados de Machine Learning (ONNX, JSON de pesos, etc.)
+# Node / Frontend (06-chat-compilekit)
+node_modules/
+dist/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Modelos y archivos pesados de Machine Learning (ONNX, pesos, etc.)
 /Models/
 /models/
 *.onnx
 *.safetensors
 *.bin
+*.pt
+*.gguf
 
-# Logs y bases de datos locales
+# Datos locales de Docker / Qdrant y bases de datos
+qdrant_data/
 *.log
 *.sqlite
 *.db
 .codegraph/
 
+# Archivos comprimidos temporales
+*.rar
+*.7z
+
 # Sistema operativo
 .DS_Store
 Thumbs.db
+Desktop.ini
